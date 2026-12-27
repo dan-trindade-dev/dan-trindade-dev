@@ -13,7 +13,7 @@ Software de orçamentos e gestão de clientes em Python: elabora orçamentos, ge
 Arquitetura Arduino como corpo/mecânica e Linux como cérebro, com sensores físicos e resposta ao toque. Em desenvolvimento.
 
 ## Competências
-Python · Arduino · Linux (terminal) · Raspberry Pi · Mecatrónica · Depuração e correção de código · Desenvolvimento assistido por IA · Testes
+Python · Arduino · Linux (terminal) · Mecatrónica · Depuração e correção de código · Desenvolvimento assistido por IA · Testes
 
 ## Formação
 E-commerce — Cognos (desde dezembro de 2026)
