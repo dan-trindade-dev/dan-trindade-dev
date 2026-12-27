@@ -18,4 +18,4 @@ Python · Arduino · Linux (terminal) · Raspberry Pi · Mecatrónica · Depura�
 ## Formação
 E-commerce — Cognos (desde dezembro de 2026)
 
-📍 Lomba, Gondomar, Porto · ✉️ contato.dantrindade@gmail.com
+📍 Entre-os-Rios, Penafiel · ✉️ contato.dantrindade@gmail.com
